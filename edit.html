@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio · Atlas Rare</title><meta name="description" content="A modern editorial travel blog for rare and remote destinations.">
+<link rel="stylesheet" href="assets/style.css"></head><body data-noeditor="true">
+
+<nav class="nav"><div class="container nav-inner">
+<a class="brand" href="index.html">Atlas<span>Rare</span></a>
+<div class="nav-links">
+<a href="destinations.html">Destinations</a><a href="journal.html">Journal</a>
+<a href="about.html">About</a><a href="edit.html">Studio</a>
+</div><a class="nav-cta" href="destinations.html">Start exploring ↗</a>
+</div></nav>
+
+<main class="admin"><aside class="admin-side"><div class="eyebrow">Atlas Studio</div><h2 style="font-family:Playfair Display,serif;font-size:2.4rem;line-height:1">Your tiny publishing desk.</h2><p class="muted">Create posts here. They are saved to this browser using localStorage.</p><a class="btn ghost" href="index.html">← View site</a></aside>
+<section class="admin-main"><div class="section-head"><div><div class="eyebrow">New story</div><h2>Publish a field note.</h2></div></div>
+<form onsubmit="savePost(event)">
+<label>Title</label><input id="pTitle" required placeholder="The valley beyond the last road">
+<label>Region</label><input id="pRegion" required placeholder="Patagonia · Chile">
+<label>Short description</label><textarea id="pExcerpt" required placeholder="A one-sentence introduction..."></textarea>
+<label>Image URL</label><input id="pImage" required placeholder="https://images.unsplash.com/...">
+<label>Story</label><textarea id="pBody" placeholder="Write the full story here..."></textarea>
+<button class="btn alt">Publish locally</button></form>
+<hr style="border:0;border-top:1px solid var(--line);margin:60px 0 35px"><h2 style="font-family:Playfair Display,serif;font-size:3rem">Your posts</h2><div id="adminPosts"></div>
+<div style="margin-top:50px;background:var(--paper2);padding:24px;border-radius:18px"><b>How editing works</b><p class="muted">On normal pages, press <em>Edit page</em>, click any outlined text, type, then press <em>Save changes</em>. Edits are browser-local. To make permanent source-code edits, open the HTML files in any text editor.</p></div></section></main>
+
+<footer class="footer"><div class="container footer-grid">
+<div><div class="brand">Atlas<span>Rare</span></div><p class="muted">Field notes from the edges of the map.</p></div>
+<div><b>Explore</b><p><a href="destinations.html">Destinations</a><br><a href="journal.html">Journal</a><br><a href="about.html">About</a></p></div>
+<div><b>Create</b><p><a href="edit.html">Open Studio</a><br><a href="#" onclick="toggleEdit();return false">Edit this page</a></p></div>
+</div><div class="container muted" style="margin-top:35px;font-size:.82rem">© 2026 Atlas Rare · Built for curious people.</div></footer>
+
+<script src="assets/app.js"></script></body></html>
